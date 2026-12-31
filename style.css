@@ -39,6 +39,7 @@ footer{border-top:1px solid #ffffff20}.foot{min-height:85px;display:flex;align-i
 .project-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:15px}
 .project-tags i{font:8px 'DM Mono',monospace;font-style:normal;color:#aab8cb;border:1px solid #2a3a51;border-radius:4px;padding:4px 6px;background:#101a2a}
 .project-link{display:inline-block;color:#85d9cf;font-size:10px;font-weight:800}
+.project-links{display: flex;flex-wrap: wrap;gap: 15px;margin-top: 12px;}
 .project-link:hover{color:#fff}
 .project-link.muted{color:#7889a2;font-weight:500}
 .project-placeholder{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 70% 25%,#345078,#121d30 62%,#0c1421)}
